@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- <div class="title">
+        <p>Выбирайте лучшее</p>
+        <div class="buttons" data-test="buttons">
+            <div data-test="forAll" class="is-active">
+                <p>Для всех</p>
+            </div>
+            <div data-test="forSmall">
+                <p>Малому бизнесу</p>
+            </div>
+            <div data-test="forHug">
+                <p>Крупному бизнесу</p>
+            </div>
+        </div>
+    </div> -->
+    <!-- <div class="cards" data-test="cards"></div> -->
+
+    <div class="block1">
+        <div class="nav">
+            <div class="logo">
+                <img src="assets/circle1.png" alt="">
+                <div class="desktop">
+                    <p>Фотосессии</p>
+                    <p>Печать фото</p>
+                    <p>Помощь приютам</p>
+                    <svg role="img" focusable="false" fill="currentColor" width="24" height="24" viewBox="0 0 24 24" cursor="pointer"><path d="M10.544 3a7.544 7.544 0 104.405 13.67L20.28 22 22 20.28l-5.33-5.33A7.544 7.544 0 0010.544 3zm-5.11 7.544a5.11 5.11 0 1110.221 0 5.11 5.11 0 01-10.221 0z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+                </div>
+            </div>
+            <div class="buttons">
+                <div class="button" id="client">
+                    <p>Стать клиентом</p>
+                </div>
+                <div class="button" id="logIn">
+                    <p>Войти</p>
+                </div>
+                <div class="burgerMenu">
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="big">
+                <div class="titlePlusButton">
+                    <div class="titlePlusSubtitile">
+                        <p class="title">Бесплатная печать</p>
+                        <p class="subtitle">Напечатаем лучшие фотографии ваших питомцев</p>
+                    </div>
+                    <div class="button">
+                        <p>Записаться</p>
+                    </div>
+                </div>
+                <img src="assets/main1.png">
+            </div>
+            <div class="threeColumns" id="left">
+                <p class="title">Оставьте <br>заявку</p>
+                <img src="assets/main2.png">
+            </div>
+            <div class="threeColumns" id="right">
+                <p class="title">Привезите <br>питомца</p>
+                <img src="assets/main4.png">
+            </div>
+            <div class="twoColumns" id="up">
+                <p class="title">Выберите снимки</p>
+                <img src="assets/main3.png">
+            </div>
+            <div class="twoColumns" id="down">
+                <p class="title">Помогите другим</p>
+                <img src="assets/main5.png">
+            </div>
+        </div>
+    </div>
+
+
+    <div class="block2">
+        <div class="nav">
+            <p class="title">Выбирайте лучшее</p>
+            <div class="buttons" data-test="buttons">
+                <div class="button active" data-test="all">
+                    <p>Для всех</p>
+                </div>
+                <div class="button" data-test="small">
+                    <p>Для малого бизнеса</p>
+                </div>
+                <div class="button" data-test="hug">
+                    <p>Для крупного бизнеса</p>
+                </div>
+            </div>
+        </div>
+        <!-- <p></p> -->
+        <div class="cards" data-test="cards"> 
+            <div class="card">
+                <div class="text">
+                    <p class="title">Милые котики</p>
+                    <p class="subtitle">Смешные фото бесплатно</p>
+                </div>
+                <img src="assets/main1.png">
+            </div>
+        </div>
+    </div>
+
+    <div class="block3 desktop">
+        <div class="blockInside">
+            <p class="title">Наши клиенты получают лучшие фотографии котиков</p>
+            <p>Каждый месяц мы собираем для вас милые и интересные фотографии котов: на природе, дома, спящие, улыбающиеся и не только. Станьте клиентом и забирайте фото!</p>
+            <div class="link">
+                <a href="https://ru.pinterest.com/search/pins/?q=%D0%BA%D0%BE%D1%82%D1%8B&rs=typed">Стать клиентом!</a>
+            </div>
+        </div>
+        <img src="https://i.pinimg.com/736x/31/74/fe/3174fe46afe896deada2a5706f368c68.jpg">
+    </div>
+
+    <div class="application phone">
+        <p class="title">Заполните заявку на фотосессию питомца</p>
+        <div class="input-container">
+            <div>
+                <input type="text" placeholder="Фамилия Имя Отчество">
+                <p>Укажите точно как в паспорте</p>
+            </div>
+            <div>
+                <input type="text" placeholder="Дата рождения">
+                <p>Заказать фотосессию можно только с 14 лет</p>
+            </div>
+            <div class="mini-input-container">
+                <input type="text" value="+7 ( ">
+            </div>
+        </div>
+        <div class="button">
+            <p>Продолжить</p>
+        </div>
+        <p class="guarantees">Мы гарантируем безопасность и сохранность ваших любимцев</p>
+        <p>Нажимая «Продолжить», я подтверждаю, что ознакомлен с Правилами бесплатной печати, <br>соглашаюсь на проведение фотосессии питомца и подбор домашнего любимца, <br>соглашаюсь с условиями, договором, даю согласие</p>
+    </div>
+
+
+    <div class="block4">
+        <p class="title">Сервисы</p>
+        <div class="grid" data-test="services">
+            <div class="first divInGrid">
+                <div class="divTitle">
+                    <p class="title">Проекты помощи животным</p>
+                    <div>
+                        <div class="active" data-test="button-offline">
+                            <p>Офлайн</p>
+                        </div>
+                        <div class="notActive" data-test="button-online">
+                            <p>Онлайн</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid">
+                    <p style="font-size: 1.4vw; align-self: center">Услуга</p>
+                    <p style="font-size: 1.4vw; text-align: right; align-self: center">Отдать нам</p>
+                    <p style="font-size: 1.4vw; text-align: right; align-self: center">Взять себе</p>
+                    <div style="display: flex; flex-direction: row; gap: 2%">
+                        <p style="font-size: 2vw;">🐾 </p>
+                        <div style="display: flex; flex-direction: column;">
+                            <p style="font-size: 1.7vw;">Печать фото</p>
+                            <p style="font-size: 1.3vw;" data-test="offline">Печать готовых снимков питомцев</p>
+                            <p style="font-size: 1.3vw;" class="notActive" data-test="online">Отправка цифровых макетов на печать</p>
+                        </div>
+                    </div>
+                    <p style="font-size: 1.3vw; text-align: right;">Файлы</p>
+                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Фотографии</p>
+                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Скачать чек</p>
+                    <div style="display: flex; flex-direction: row; gap: 2%">
+                        <p style="font-size: 2vw;">📸</p>
+                        <div style="display: flex; flex-direction: column;">
+                            <p style="font-size: 1.7vw;">Фотосессии</p>
+                            <p style="font-size: 1.3vw;" data-test="offline">Съемка животных в нашей студии</p>
+                            <p style="font-size: 1.3vw;" class="notActive" data-test="online">Электронная запись к фотографу</p>
+                        </div>
+                    </div>
+                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Питомца</p>
+                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Фотографии</p>
+                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Выбрать дату</p>
+                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Получить талон</p>
+                    <div style="display: flex; flex-direction: row; gap: 2%">
+                        <p style="font-size: 2vw;">🏠</p>
+                        <div style="display: flex; flex-direction: column;">
+                            <p style="font-size: 1.7vw;">Адопция</p>
+                            <p style="font-size: 1.3vw;" data-test="offline">Передача хвостиков в добрые руки</p>
+                            <p style="font-size: 1.3vw;" class="notActive" data-test="online">Просмотр анкет бездомных животных</p>
+                        </div>
+                    </div>
+                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Принять в приют</p>
+                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Забрать домой</p>
+                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Подать заявку</p>
+                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Выбрать питомца</p>
+                </div>
+            </div>
+            <div class="second divInGrid" data-test="service">
+                <p class="title">Поддержка</p>
+                <p class="subtitle">Любой вопрос решим по телефону или в чате</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="block6">
+        <div class="nav">
+            <p class="title">О нас</p>
+            <div class="buttons">
+                <div class="button active" data-test="button-achievement">
+                    <p>Достижения</p>
+                </div>
+                <div class="button" data-test="button-volunteering">
+                    <p>Волонтерство</p>
+                </div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="first">
+                <div class="titlePlusSubtitile">
+                    <p class="title">Наша компания – лучший волонтерский проект России</p>
+                    <p class="subtitle" data-test="achievement">Пятый год подряд по версии Новиковой Полины</p>
+                    <p class="subtitle notActive" data-test="volunteering">Стажировки для начинающих фотографов и кинологов со всей страны</p>
+                </div>
+                <img src="assets/image.png">
+            </div>
+            <div class="row">
+                <div class="titlePlusSubtitile">
+                    <p class="title" data-test="achievement">Крупнейшее волонтерское движение</p>
+                    <p class="title notActive" data-test="volunteering">Волонтерство в нашем проекте</p>
+                    <ul class="subtitle" data-test="achievement">
+                        <li>40 тысяч единомышленников уже присоединились к нам</li>
+                        <li>800+ приютов и кураторов в 2500 городах</li>
+                    </ul>
+                    <p class="subtitle notActive" data-test="volunteering">Ждем вас в нашей дружной команде помощи животным</p>
+                </div>
+                <img src="assets/circle1.png" alt="">
+            </div>
+            <div class="row">
+                <div class="titlePlusSubtitile">
+                    <p class="title" data-test="achievement">Отзывы</p>
+                    <p class="subtitle" data-test="achievement">Мы читаем все ваши истории о любимцах. И каждый день стараемся делать мир добрее</p>
+                    <p class="title notActive" data-test="volunteering">Свой в Хвостиках</p>
+                    <p class="subtitle notActive" data-test="volunteering">Делитесь анкетами питомцев и находите им новый дом</p>
+                </div>
+                <img src="assets/circle2.png" alt="">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
