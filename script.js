@@ -157,14 +157,27 @@ document.addEventListener("DOMContentLoaded", () => {
         ]
     };
 
-    const divCards = document.querySelector('[data-test="cards"]');
+    let divCards;
+    if(window.innerWidth > 1024){
+        divCards = document.querySelector('[data-test="cards-desktop"]');
+    }
+    else{
+        divCards = document.querySelector('[data-test="cards-phone"]');
+    }
     const cards = [...divCards.children];
     const divButtons = document.querySelector('[data-test="buttons"]');
     const buttons = [...divButtons.children];
+    const smallCompany = document.querySelector('[data-test="smallCompany"]');
+    const hugCompany = document.querySelector('[data-test="hugCompany"]');
+    const more = document.querySelector('[data-test="more"]');
+    const clone = more.cloneNode(true);
 
     divCards.innerHTML = "";
     const cardsType = CARDS["all"];
     create(cardsType);
+    if(window.innerWidth < 1025){
+        divCards.appendChild(more);
+    }
 
 
     buttons.forEach(button => {
@@ -175,8 +188,23 @@ document.addEventListener("DOMContentLoaded", () => {
             button.classList.add("active");
             divCards.innerHTML = "";
             const type = button.dataset.test;
+            if(type == "hug"){
+                hugCompany.style.display = "block";
+                smallCompany.style.display = "none";
+            }
+            else if(type == "small"){
+                hugCompany.style.display = "none";
+                smallCompany.style.display = "block";
+            }
+            else{
+                hugCompany.style.display = "none";
+                smallCompany.style.display = "none";
+            }
             const cardsType = CARDS[type];
             create(cardsType);
+            if(window.innerWidth < 1025){
+                divCards.appendChild(more);
+            }
         });
     });
 
@@ -270,13 +298,21 @@ document.addEventListener("DOMContentLoaded", () => {
             subtitle.classList.add("subtitle");
             const image = document.createElement('img');
             const newDiv = document.createElement('div');
-            newDiv.appendChild(title);
-            newDiv.appendChild(subtitle);
-            newDiv.classList.add("text");
-            newCard.appendChild(newDiv);
-            newCard.appendChild(image);
+            if(window.innerWidth > 1024){
+                newDiv.appendChild(title);
+                newDiv.appendChild(subtitle);
+                newDiv.classList.add("text");
+                newCard.appendChild(newDiv);
+                newCard.appendChild(image);
+                subtitle.textContent = element.subtitle;
+            }
+            else{
+                newDiv.appendChild(image);
+                newDiv.classList.add("smallCard");
+                newCard.appendChild(newDiv);
+                newCard.appendChild(title);
+            }
             title.textContent = element.title;
-            subtitle.textContent = element.subtitle;
             image.src = element.image;
             divCards.appendChild(newCard);
         });

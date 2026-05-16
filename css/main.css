@@ -92,6 +92,7 @@ input{
             }
         }
         .buttons{
+            align-items: center;
             display: flex;
             flex-direction: row;
             gap: clamp(10px, 2vw, 15px);
@@ -216,8 +217,9 @@ input{
         width: 100%;
         max-width: 800px;
         height: 100vh;
-        max-height: 100vw;
+        max-height: 120vw;
         .nav{
+            height: 5%;
             .logo{
                 .desktop{
                     display: none;
@@ -282,6 +284,9 @@ input{
     display: flex;
     flex-direction: column;
     gap: clamp(5px, 2vw, 20px);
+    .phone{
+        display: none;
+    }
     .nav{
         display: flex;
         flex-direction: row;
@@ -329,8 +334,7 @@ input{
             text-align: center;
             border-radius: clamp(10px, 2vw, 20px);
             width: 22%;
-            min-width: 240px;
-            max-height: 300px;
+            aspect-ratio: 4 / 5;
             background-color: #EDD7BF;
             img{
                 max-height: 60%;
@@ -347,6 +351,48 @@ input{
             }
             .subtitle{
                 font-size: clamp(10px, 1.6vw, 20px);
+            }
+        }
+    }
+    @media (max-width: 1024px) {
+        max-width: 900px;
+        .desktop{
+            display: none;
+        }
+        .nav{
+            justify-content: center;
+            .buttons{
+                width: 100%;
+                justify-content: space-evenly;
+                .button{
+                    min-width: 100px;
+                }
+            }
+        }
+        .phone{
+            display: flex;
+            flex-direction: column;
+            .cards{
+                .card{
+                    width: 30%;
+                    aspect-ratio: 4 / 3;
+                    background-color: #fff;
+                    .title{
+                        font-size: clamp(15px, 1.5vw, 30px);
+                    }
+                    .smallCard{
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        width: 80%;
+                        background-color: #dcbd95;
+                        border-radius: clamp(20px, 2vw, 30px);
+                        aspect-ratio: 1 / 1;
+                        img{
+                            width: 70%;
+                        }
+                    }
+                }
             }
         }
     }
@@ -420,7 +466,7 @@ input{
             padding: 2vw;
             gap: 6%;
         }
-         :is(.divTitle){
+        :is(.divTitle){
             display: flex;
             flex-direction: row;
             justify-content: space-between;
@@ -455,8 +501,26 @@ input{
             height: 100%;
             gap: 1%;
             align-items: flex-end;
+            .title{
+                font-size: clamp(13px, 1.6vw, 30px);
+            }
+            .right{
+                text-align: right;
+            }
+            .min-title{
+                font-size: clamp(10px, 1.3vw, 30px);
+            }
             .notActive{
                 display: none;
+            }
+            .column{
+                display: flex;
+                flex-direction: column;
+            }
+            .row{
+                display: flex;
+                flex-direction: row;
+                gap: 2%;
             }
         }
         :is(.first){
@@ -474,7 +538,7 @@ input{
                 font-size: clamp(20px, 3vw, 50px);
             }
             :is(.subtitle){
-                font-size: clamp(20px, 1.5vw, 30px);
+                font-size: clamp(15px, 1.5vw, 30px);
             }
         }
         @media (max-width: 1024px) {
@@ -502,10 +566,10 @@ input{
     background-color: #D0A66F;
     border-radius: clamp(5px, 2vw, 15px);
     p{
-        font-size: 1.5vw;
+        font-size: clamp(8px, 1.5vw, 22px);
     }
     :is(.title){
-        font-size: 3vw;
+        font-size: clamp(20px, 3vw, 50px);
         align-self: start;
     }
     :is(.input-container){
@@ -521,7 +585,7 @@ input{
             background-color: #D0A66F;
             width: 100%;
             padding: 2%;
-            font-size: 1.5vw;
+            font-size: clamp(8px, 1.5vw, 22px);
             border-radius: clamp(4px, 1vw, 10px) clamp(4px, 1vw, 10px) 0 0;
             border-bottom: 2px solid #4E2C0F;
         }
@@ -535,7 +599,7 @@ input{
             gap: clamp(4px, 0.5vw, 10px);;
             p{
                 color: #4E2C0F;
-                font-size: 1.5vw;
+                font-size: clamp(8px, 1.5vw, 22px);
             }
         }
     }
@@ -548,7 +612,7 @@ input{
     justify-content: center;
     border-radius: clamp(5px, 2vw, 20px);
     p{
-        font-size: 2vw;
+        font-size: clamp(8px, 1.5vw, 22px);
     }
 }
 }
@@ -611,7 +675,7 @@ input{
         font-size: clamp(20px, 3vw, 50px);
     }
     :is(.subtitle){
-        font-size: clamp(20px, 1.5vw, 30px);
+        font-size: clamp(15px, 1.5vw, 30px);
         margin-top: 2%;
     }
     :is(.grid){

@@ -8,22 +8,6 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- <div class="title">
-        <p>Выбирайте лучшее</p>
-        <div class="buttons" data-test="buttons">
-            <div data-test="forAll" class="is-active">
-                <p>Для всех</p>
-            </div>
-            <div data-test="forSmall">
-                <p>Малому бизнесу</p>
-            </div>
-            <div data-test="forHug">
-                <p>Крупному бизнесу</p>
-            </div>
-        </div>
-    </div> -->
-    <!-- <div class="cards" data-test="cards"></div> -->
-
     <div class="block1">
         <div class="nav">
             <div class="logo">
@@ -83,7 +67,11 @@
 
     <div class="block2">
         <div class="nav">
-            <p class="title">Выбирайте лучшее</p>
+            <div class="desktop">
+                <p class="title">Выбирайте лучшее</p>
+                <p data-test="smallCompany" style="display: none; font-size: clamp(10px, 1.6vw, 20px);">Для компаний с оборотом до 500 млн ₽ в год</p>
+                <p data-test="hugCompany" style="display: none; font-size: clamp(10px, 1.6vw, 20px);">Для компаний с оборотом от 500 млн ₽ в год</p>
+            </div>
             <div class="buttons" data-test="buttons">
                 <div class="button active" data-test="all">
                     <p>Для всех</p>
@@ -96,8 +84,41 @@
                 </div>
             </div>
         </div>
-        <!-- <p></p> -->
-        <div class="cards" data-test="cards"> 
+
+        <div class="phone">
+            <!-- <div>
+                <img src="assets/circle1.png">
+                <div>
+                    <p class="title">Получение фотографий</p>
+                    <p class="subtitle">Получайте фотографии в любом отделении нашей компании</p>
+                </div>
+            </div> -->
+
+            <div class="cards" data-test="cards-phone">
+                <div class="card">
+                    <div class="smallCard">
+                        <img src="assets/main1.png">
+                    </div>
+                    <p class="title">Милые котики</p>
+                </div>
+                <div class="card" data-test="more">
+                    <div class="smallCard">
+                        <img src="assets/main4.png">
+                    </div>
+                    <p class="title">Ещё</p>
+                </div>
+            </div>
+
+            <!-- <div>
+                <img src="assets/circle1.png">
+                <div>
+                    <p class="title">Поддержка</p>
+                    <p class="subtitle">Любой вопрос решим по телефону или в чате</p>
+                </div>
+            </div> -->
+        </div>
+
+        <div class="cards desktop" data-test="cards-desktop"> 
             <div class="card">
                 <div class="text">
                     <p class="title">Милые котики</p>
@@ -158,44 +179,44 @@
                     </div>
                 </div>
                 <div class="grid">
-                    <p style="font-size: 1.4vw; align-self: center">Услуга</p>
-                    <p style="font-size: 1.4vw; text-align: right; align-self: center">Отдать нам</p>
-                    <p style="font-size: 1.4vw; text-align: right; align-self: center">Взять себе</p>
-                    <div style="display: flex; flex-direction: row; gap: 2%">
-                        <p style="font-size: 2vw;">🐾 </p>
-                        <div style="display: flex; flex-direction: column;">
-                            <p style="font-size: 1.7vw;">Печать фото</p>
-                            <p style="font-size: 1.3vw;" data-test="offline">Печать готовых снимков питомцев</p>
-                            <p style="font-size: 1.3vw;" class="notActive" data-test="online">Отправка цифровых макетов на печать</p>
+                    <p class="title">Услуга</p>
+                    <p class="title right">Отдать нам</p>
+                    <p class="title right">Взять себе</p>
+                    <div class="row">
+                        <p class="title">🐾 </p>
+                        <div class="column">
+                            <p class="title">Печать фото</p>
+                            <p class="min-title" data-test="offline">Печать готовых снимков питомцев</p>
+                            <p class="notActive min-title" data-test="online">Отправка цифровых макетов на печать</p>
                         </div>
                     </div>
-                    <p style="font-size: 1.3vw; text-align: right;">Файлы</p>
-                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Фотографии</p>
-                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Скачать чек</p>
-                    <div style="display: flex; flex-direction: row; gap: 2%">
-                        <p style="font-size: 2vw;">📸</p>
-                        <div style="display: flex; flex-direction: column;">
-                            <p style="font-size: 1.7vw;">Фотосессии</p>
-                            <p style="font-size: 1.3vw;" data-test="offline">Съемка животных в нашей студии</p>
-                            <p style="font-size: 1.3vw;" class="notActive" data-test="online">Электронная запись к фотографу</p>
+                    <p class="min-title right">Файлы</p>
+                    <p class="min-title right" data-test="offline">Фотографии</p>
+                    <p class="notActive min-title right" data-test="online">Скачать чек</p>
+                    <div class="row">
+                        <p class="title">📸</p>
+                        <div class="column">
+                            <p class="title">Фотосессии</p>
+                            <p class="min-title" data-test="offline">Съемка животных в нашей студии</p>
+                            <p class="notActive min-title" data-test="online">Электронная запись к фотографу</p>
                         </div>
                     </div>
-                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Питомца</p>
-                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Фотографии</p>
-                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Выбрать дату</p>
-                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Получить талон</p>
-                    <div style="display: flex; flex-direction: row; gap: 2%">
-                        <p style="font-size: 2vw;">🏠</p>
-                        <div style="display: flex; flex-direction: column;">
-                            <p style="font-size: 1.7vw;">Адопция</p>
-                            <p style="font-size: 1.3vw;" data-test="offline">Передача хвостиков в добрые руки</p>
-                            <p style="font-size: 1.3vw;" class="notActive" data-test="online">Просмотр анкет бездомных животных</p>
+                    <p class="min-title right" data-test="offline">Питомца</p>
+                    <p class="min-title right" data-test="offline">Фотографии</p>
+                    <p class="notActive min-title right" data-test="online">Выбрать дату</p>
+                    <p class="notActive min-title right" data-test="online">Получить талон</p>
+                    <div class="row">
+                        <p class="title">🏠</p>
+                        <div class="column">
+                            <p class="title">Адопция</p>
+                            <p class="min-title" data-test="offline">Передача хвостиков в добрые руки</p>
+                            <p class="notActive min-title" data-test="online">Просмотр анкет бездомных животных</p>
                         </div>
                     </div>
-                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Принять в приют</p>
-                    <p style="font-size: 1.3vw; text-align: right;" data-test="offline">Забрать домой</p>
-                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Подать заявку</p>
-                    <p style="font-size: 1.3vw; text-align: right;" class="notActive" data-test="online">Выбрать питомца</p>
+                    <p class="min-title right" data-test="offline">Принять в приют</p>
+                    <p class="min-title right" data-test="offline">Забрать домой</p>
+                    <p class="notActive min-title right" data-test="online">Подать заявку</p>
+                    <p class="notActive min-title right" data-test="online">Выбрать питомца</p>
                 </div>
             </div>
             <div class="second divInGrid" data-test="service">
